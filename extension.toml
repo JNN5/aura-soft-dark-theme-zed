@@ -1,0 +1,32 @@
+# Aura Soft Dark Theme Extension Manifest
+# Adjust the repository URL to your actual public repo before publishing.
+
+name = "aura-soft-dark"
+display_name = "Aura Soft Dark"
+description = "A soft, contrast-balanced dark theme for Zed featuring a violet / aqua / amber triad."
+version = "0.1.0"
+schema_version = 1
+
+# Public repository hosting this extension (GitHub, GitLab, etc.)
+repository = "https://github.com/JNN5/aura-soft-dark-theme-zed"
+
+# License identifier (SPDX). Ensure a matching LICENSE file exists.
+license = "MIT"
+
+# Author / maintainer list
+authors = ["JNN5"]
+
+# Optional classification
+categories = ["Themes"]
+
+# List of theme JSON files shipped with this extension (relative paths)
+themes = ["themes/aura-soft-dark.json"]
+
+# (Optional future files you might add)
+# readme = "README.md"
+# changelog = "CHANGELOG.md"
+
+# When you release updates:
+# - Bump version (semver).
+# - Tag the commit (e.g. v0.1.1).
+# - Submit/update the extension index entry if required.
